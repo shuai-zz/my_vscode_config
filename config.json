@@ -11,6 +11,7 @@
     "cmake.configureOnOpen": true,
     "workbench.editor.enablePreview": false,
     "git.autofetch": true,
+    //---------------------------vim setting----------------------------
     "vim.sneak": true,
     "vim.incsearch": true,
     "vim.useSystemClipboard": true,
@@ -107,7 +108,7 @@
     },
 
 
-    //---------------------------mactex setting----------------------------
+    //---------------------------latex setting----------------------------
     "latex-workshop.latex.tools": [
         {
             "name": "xelatex",
