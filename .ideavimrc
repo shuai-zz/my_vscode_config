@@ -1,0 +1,66 @@
+"==========================================================================
+"= Extensions =============================================================
+"==========================================================================
+
+Plug 'tpope/vim-commentary'
+Plug 'tpope/vim-surround' " Surround plugin
+
+
+"==========================================================================
+"= Basic Settings =========================================================
+"==========================================================================
+set clipboard+=unnamed " 使用系统剪切板
+set ignorecase
+set scrolloff=30
+set history=200
+
+set number
+set relativenumber
+
+set sneak
+set incsearch          " 增量搜索
+set hlsearch           " 高亮搜索结果
+set keep-english-in-normal
+
+
+"==========================================================================
+"= No Leader Keymaps ======================================================
+"==========================================================================
+nmap ge <action>(GotoNextError)
+nmap gt <action>(GotoTest)
+nmap gm <action>(MethodUp)
+
+nmap H ^
+nmap L $
+vmap H ^
+vmap L $
+
+
+"==========================================================================
+"= leader-key ==============================================================
+"==========================================================================
+" 设置 leader 键为空格
+let mapleader = " "
+
+nmap <leader>q <action>(PreviousTab)
+nmap <leader>e <action>(NextTab)
+" K 键触发换行插入（静默执行）
+nmap <silent> K :action lineBreakInsert<CR>
+
+" 禁用 IdeaVim 处理以下快捷键，交给 IDE 原生处理
+set keymap=<builtin>
+imap <C-a> <Nop>
+nmap <C-a> <Nop>
+imap <C-f> <Nop>
+nmap <C-f> <Nop>
+imap <C-c> <Nop>
+nmap <C-c> <Nop>
+imap <C-v> <Nop>
+nmap <C-v> <Nop>
+imap <C-b> <Nop>
+nmap <C-b> <Nop>
+imap <C-j> <Nop>
+nmap <C-j> <Nop>
+imap <C-p> <Nop>
+nmap <C-p> <Nop>
+
